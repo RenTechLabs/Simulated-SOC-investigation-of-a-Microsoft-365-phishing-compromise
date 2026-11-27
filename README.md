@@ -1,0 +1,1 @@
+# Simulated-SOC-investigation-of-a-Microsoft-365-phishing-compromise
